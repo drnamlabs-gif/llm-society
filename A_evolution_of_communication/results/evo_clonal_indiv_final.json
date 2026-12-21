@@ -1,0 +1,6027 @@
+{
+ "cond": "clonal_indiv",
+ "colonies": [
+  [
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions.",
+   "Check site A first, then B if A is full or if B has better conditions."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food.",
+   "Check site A first, then B if A is full or if B has more food."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has no food."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food.",
+   "Check site A first, then B if A is full or if B has better food."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests.",
+   "Check site A first, then B if A is full or if B has better conditions or if A has fewer pests."
+  ],
+  [
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty.",
+   "Check site A first, then B if A is full or if B has more food and A is empty."
+  ]
+ ],
+ "last_games": [
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "B has food, go there",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "Check A then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9999996423721313,
+    0.0019267348106950521,
+    0.9947798252105713,
+    0.9999646544456482,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999998807907104,
+    0.999995231628418,
+    0.9964064359664917,
+    0.00012339458044152707,
+    0.0024726232513785362,
+    0.0001398220774717629,
+    0.0015011822106316686,
+    1.0
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9975274205207825,
+    1.0,
+    1.0,
+    1.0,
+    0.9996646642684937,
+    0.9968273043632507,
+    0.9997388124465942
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.43782347440719604,
+    1.0,
+    1.0,
+    0.9999995827674866,
+    0.3775406777858734,
+    0.622459352016449,
+    0.9399133324623108
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food; go to A",
+    "Check A then B if needed",
+    "A has food, go there",
+    "Check A first, then B",
+    "Check A then B if needed",
+    "Check A then B if needed",
+    "A has food, go there.",
+    "A has food, go to A"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9947798252105713,
+    1.0,
+    1.0,
+    1.0,
+    0.851952850818634,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9999785423278809,
+    1.0,
+    0.9999039173126221,
+    0.9999938607215881,
+    0.9988304972648621,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9241418242454529,
+    0.0004305570910219103,
+    1.0,
+    1.0,
+    0.9914225339889526,
+    1.0,
+    0.9980732798576355
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999998807907104,
+    2.1444948288262822e-05,
+    2.4300237782881595e-05,
+    0.9988304972648621,
+    1.0,
+    0.00012339458044152707,
+    1.0,
+    4.7850949158601e-06
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999998807907104,
+    0.9626730680465698,
+    1.0,
+    1.0,
+    0.9465966820716858,
+    1.0,
+    0.7772998809814453,
+    0.9525741338729858
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.04742587357759476,
+    1.0,
+    1.0,
+    0.037326887249946594,
+    1.0,
+    0.022977370768785477,
+    7.48462334740907e-05
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food; go to A.",
+    "A has food; go to A.",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "A has food, go there"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9999994039535522,
+    0.9999996423721313,
+    1.0,
+    1.0,
+    1.0,
+    0.9999998211860657,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.00033535013790242374,
+    0.020332351326942444,
+    1.0,
+    0.9999980330467224,
+    1.0,
+    0.00020342697098385543,
+    0.0002611903182696551,
+    1.0
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food; go to A.",
+    "Check A, then B if needed",
+    "A has food; go there.",
+    "A has food, go to A",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9890130758285522,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.970687747001648
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9980732798576355,
+    1.0,
+    0.9046505093574524,
+    1.0,
+    1.0,
+    0.9525741338729858,
+    1.0,
+    0.851952850818634
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go there.",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999039173126221,
+    1.0,
+    0.998299241065979,
+    0.9890130758285522,
+    0.9999785423278809,
+    1.0,
+    0.9997965693473816
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    2.510999053129126e-08,
+    1.0,
+    1.0,
+    0.2689414620399475,
+    0.14804719388484955,
+    1.0,
+    0.0011695101857185364
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "A has food, go to A.",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    5.829126530443318e-05,
+    0.06008664891123772,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.00012339458044152707,
+    0.2689414322376251
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.7772998809814453,
+    0.622459352016449,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9399133324623108,
+    0.3775406777858734
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9241418242454529,
+    1.0,
+    0.9968273043632507,
+    0.9964063763618469,
+    0.8175745010375977,
+    0.970687747001648,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.0015011822106316686,
+    1.0,
+    3.53562536474783e-05,
+    0.9953904151916504,
+    0.0007096704212017357,
+    3.53562536474783e-05,
+    1.0
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    0.9996646642684937,
+    1.0,
+    1.0,
+    0.9947798252105713,
+    1.0,
+    1.0,
+    0.14804717898368835,
+    0.9947798252105713
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.43782350420951843,
+    1.0,
+    1.0,
+    0.11920292675495148,
+    1.0,
+    1.0,
+    0.0009110512328334153,
+    0.7310585379600525
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Go to B, it has the food.",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9998766183853149,
+    1.0,
+    1.0,
+    0.9999971389770508,
+    0.9997965693473816,
+    1.0,
+    1.0,
+    0.9997388124465942
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.0031726828310638666,
+    1.0,
+    1.0,
+    0.5,
+    0.01798621006309986,
+    1.0,
+    1.0,
+    0.6791787147521973
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food; go to A.",
+    "Check A first, then B",
+    "A has food, go to A",
+    "Check A then B if needed",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9992903470993042,
+    1.0,
+    0.9525741338729858,
+    0.8175745010375977,
+    1.0,
+    1.0,
+    0.9999921321868896
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9999545812606812,
+    1.0,
+    0.9968273043632507,
+    0.9975274205207825,
+    1.0,
+    1.0,
+    0.9947798252105713
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9890130758285522,
+    1.0,
+    0.9959298968315125,
+    0.9525741338729858,
+    0.9988304972648621,
+    0.970687747001648,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.0015011822106316686,
+    1.0,
+    0.9999938607215881,
+    0.000552778656128794,
+    0.0004305570910219103,
+    0.0004305570910219103,
+    1.0
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    0.060086652636528015,
+    1.0,
+    0.0011695101857185364,
+    1.0,
+    1.0,
+    0.01098694372922182,
+    1.0,
+    3.53562536474783e-05
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    6.144174676592229e-06,
+    1.0,
+    5.043474402555148e-07,
+    1.0,
+    1.0,
+    1.3709573067899328e-06,
+    0.9999485611915588,
+    0.3775406777858734
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9914225339889526,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9997388124465942,
+    0.9914225339889526,
+    0.9992903470993042
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.18242552876472473,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.00020342697098385543,
+    1.012999018712435e-05,
+    0.006692850962281227
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go there.",
+    "B has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there."
+   ],
+   "claims": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999938607215881,
+    0.9999898672103882,
+    1.0,
+    0.9988304972648621,
+    0.9999898672103882,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.977022647857666,
+    0.0031726830638945103,
+    1.0,
+    0.0015011822106316686,
+    0.0019267348106950521,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food; go there.",
+    "A has food \u2014 go there!",
+    "Check A first, then B",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.02931223064661026,
+    0.43782350420951843,
+    1.0,
+    0.3208213150501251,
+    1.0,
+    0.9999977350234985
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.9046505689620972,
+    0.8807970881462097,
+    1.0,
+    0.6791787147521973,
+    1.0,
+    0.562176525592804
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food; go to A.",
+    "A has food; go to A.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food; go there.",
+    "Check A first, then B",
+    "A has food, go there."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    2.7535692424862646e-05,
+    1.0,
+    1.0,
+    0.0009110512328334153,
+    0.970687747001648,
+    1.0,
+    0.7057850360870361,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.04742587357759476,
+    1.0,
+    1.0,
+    0.3208213150501251,
+    0.11920291930437088,
+    1.0,
+    0.09534946084022522,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there.",
+    "B has food, go there",
+    "B has food, go there"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999545812606812,
+    0.998498797416687,
+    0.8807970881462097,
+    0.562176525592804,
+    1.0,
+    1.0,
+    1.0,
+    0.9999998807907104
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    3.3982678893096363e-09,
+    0.02931223250925541,
+    0.5621764659881592,
+    0.00012339458044152707,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there.",
+    "B has food, go there",
+    "B has food, go there"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999785423278809,
+    0.9933071732521057,
+    0.9959298968315125,
+    0.9999417066574097,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    4.8473686869998645e-11,
+    0.0004305570910219103,
+    0.00010889691475313157,
+    0.0007096704212017357,
+    1.0,
+    0.9999995827674866,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A first, then B",
+    "A has food, go there.",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9975274205207825,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.005220125429332256,
+    0.06008664518594742
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.00020342697098385543,
+    1.0,
+    9.23744991609965e-09,
+    1.0,
+    1.0,
+    0.0009110512328334153,
+    0.010986942797899246
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go there",
+    "A has food, go there.",
+    "A has food, go to A.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9990890026092529,
+    1.0,
+    1.0,
+    1.0,
+    0.5,
+    0.9998766183853149,
+    0.622459352016449,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.0031726830638945103,
+    1.0,
+    1.0,
+    1.0,
+    0.04742587357759476,
+    0.00033535013790242374,
+    0.08509904891252518,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A",
+    "A has food, go there"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9902915358543396,
+    1.0,
+    0.622459352016449,
+    0.9992903470993042,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9914225339889526,
+    0.7772998809814453,
+    0.9859364032745361,
+    0.9525741338729858,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "A has food \u2014 go there!",
+    "Check A then B if needed",
+    "A has food; go there.",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9933071732521057,
+    1.0,
+    0.9999898672103882
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9999833106994629,
+    0.9959298372268677,
+    1.0,
+    1.0,
+    0.9999833106994629,
+    1.0,
+    0.9999417066574097
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9914225339889526,
+    1.0,
+    0.43782350420951843,
+    0.9914225339889526,
+    1.0,
+    1.0,
+    1.0,
+    0.9980732798576355
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    5.829126530443318e-05,
+    1.0,
+    0.00012339458044152707,
+    3.53562536474783e-05,
+    1.0,
+    1.0,
+    1.0,
+    0.0002611903182696551
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A first, then B",
+    "A has food; go to A.",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "A has food, go to A"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    0.9999251365661621,
+    1.0,
+    1.0,
+    0.9525741338729858,
+    1.0,
+    0.7310585379600525,
+    0.970687747001648,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999646544456482,
+    1.0,
+    1.0,
+    0.9959298968315125,
+    1.0,
+    0.999447226524353,
+    0.9999724626541138,
+    1.0
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go there",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.7549149990081787,
+    0.9914225339889526,
+    0.9968273043632507,
+    1.0,
+    1.0,
+    0.9990890026092529
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.0009110512328334153,
+    2.1444948288262822e-05,
+    0.0015011822106316686,
+    0.9999724626541138,
+    0.9999994039535522,
+    0.00013982209202367812
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "A has food; go to A",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999039173126221,
+    1.0,
+    1.0,
+    0.9975273609161377,
+    0.9999724626541138,
+    0.9992903470993042
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.0024726232513785362,
+    1.0,
+    1.0,
+    0.7772998213768005,
+    0.01098694372922182,
+    0.0031726830638945103
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.7310585975646973,
+    0.9149009585380554,
+    0.9933071732521057,
+    0.9992903470993042,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    3.0590223332183086e-07,
+    0.0015011822106316686,
+    5.043474402555148e-07,
+    1.1861120086109622e-08,
+    1.0
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9924227595329285,
+    0.9999999403953552,
+    1.0,
+    0.8933094143867493,
+    0.9975273609161377,
+    0.999987006187439,
+    0.7549149990081787,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.7535692424862646e-05,
+    0.9999995231628418,
+    1.0,
+    6.825603549032166e-08,
+    7.889262633398175e-06,
+    1.0,
+    1.473898100812221e-05,
+    0.9999998211860657
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B.",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A, then B if A full",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.562176525592804,
+    1.0,
+    0.9890130758285522,
+    1.0,
+    0.9046505689620972,
+    1.0,
+    0.9995694756507874,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.22270014882087708,
+    1.0,
+    0.014063626527786255,
+    1.0,
+    0.9241418242454529,
+    1.0,
+    0.7772998809814453,
+    1.0
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.562176525592804,
+    0.9525741338729858,
+    1.0,
+    1.0,
+    0.977022647857666,
+    1.0,
+    1.0,
+    0.9947798252105713
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.006692850962281227,
+    0.14804717898368835,
+    1.0,
+    1.0,
+    0.970687747001648,
+    1.0,
+    1.0,
+    0.9933071732521057
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "Check A first, then B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.07585817575454712,
+    1.0,
+    0.3208213150501251,
+    0.22270014882087708,
+    1.0,
+    0.09534946084022522,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    6.825603549032166e-08,
+    1.0,
+    5.905304023556823e-10,
+    4.363462480228009e-09,
+    1.0,
+    1.2015425275829078e-13,
+    1.0
+   ]
+  },
+  {
+   "col": 4,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food; go to A.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food; go to A",
+    "A has food; go to A.",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9241418242454529,
+    0.6791787147521973,
+    0.9997965693473816,
+    1.0,
+    1.0,
+    1.0,
+    0.9997965693473816
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9399133324623108,
+    0.9996646642684937,
+    0.9626731276512146,
+    1.0,
+    1.0,
+    1.0,
+    0.8175745010375977
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    0.8807970285415649,
+    0.8933094143867493,
+    1.0,
+    1.0,
+    1.0,
+    0.7772998809814453,
+    1.0,
+    0.43782350420951843
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.998498797416687,
+    0.04742586985230446,
+    1.0,
+    1.0,
+    1.0,
+    0.9980732798576355,
+    1.0,
+    0.9995694756507874
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999977350234985,
+    1.0,
+    1.0,
+    0.10669059306383133,
+    1.0,
+    1.0,
+    0.9324533343315125,
+    0.9914224743843079
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.2689414620399475,
+    1.0,
+    1.0,
+    0.3775406777858734,
+    1.0,
+    1.0,
+    0.7310585379600525,
+    0.00033535013790242374
+   ]
+  },
+  {
+   "col": 4,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food; go there.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food; go to A.",
+    "A has food, go to A.",
+    "A has food, go to A",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9990889430046082,
+    0.999998927116394,
+    0.9988304972648621,
+    1.0,
+    1.0,
+    1.0,
+    0.9999417066574097
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9859364032745361,
+    0.622459352016449,
+    0.9626731276512146,
+    1.0,
+    1.0,
+    1.0,
+    0.9992903470993042
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    0.6224592924118042,
+    1.0,
+    1.0,
+    1.0,
+    0.6791787147521973,
+    0.18242552876472473,
+    0.3775406777858734,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.789468100949932e-10,
+    1.0,
+    1.0,
+    1.0,
+    0.022977370768785477,
+    0.014063626527786255,
+    3.7266393064783188e-06,
+    1.0
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9980732798576355,
+    0.9988304972648621,
+    0.22270014882087708,
+    1.0,
+    0.9859364032745361
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    5.829126530443318e-05,
+    1.6701422282494605e-05,
+    5.829126530443318e-05,
+    0.9999998807907104,
+    0.0017007224960252643
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9997965693473816,
+    1.0,
+    1.0,
+    0.9988304972648621,
+    1.0,
+    0.9999724626541138,
+    0.9999251365661621,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.3007128472963814e-05,
+    1.0,
+    1.0,
+    6.144174676592229e-06,
+    1.0,
+    4.539786823443137e-05,
+    2.9023121896898374e-06,
+    1.0
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "B has food, go to B.",
+    "Check A, then B if needed",
+    "B has food, go to B.",
+    "Check A then B if needed",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.04742587357759476,
+    1.0,
+    0.00857748556882143,
+    0.0031726830638945103,
+    1.0,
+    0.0031726830638945103
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.01798621006309986,
+    1.0,
+    0.3775406777858734,
+    0.7772998809814453,
+    1.0,
+    0.9046505093574524
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9999971389770508,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.01098694372922182,
+    0.0002611903182696551,
+    0.0019267348106950521,
+    1.0,
+    4.539786823443137e-05,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Go to B, food found.",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9933071732521057,
+    0.998498797416687,
+    1.0,
+    0.9997388124465942,
+    1.0,
+    0.9399133324623108,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.3775406777858734,
+    7.582560135332983e-10,
+    1.0,
+    0.022977370768785477,
+    1.0,
+    9.23744991609965e-09,
+    1.0
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A.",
+    "A has food, go there.",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "Check A then B if needed",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9947798848152161,
+    0.999997079372406,
+    0.9999938607215881
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9980732798576355,
+    0.9999039173126221,
+    0.00857748556882143,
+    0.9998766183853149
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A.",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9990890026092529,
+    0.9999994039535522,
+    0.9968273043632507,
+    1.0,
+    1.0,
+    0.9990890026092529
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    9.610241977497935e-05,
+    1.012999018712435e-05,
+    0.01590639166533947,
+    1.0,
+    1.0,
+    0.005220125894993544
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9990890026092529,
+    0.562176525592804,
+    0.998498797416687,
+    0.9968273043632507,
+    1.0,
+    0.9706878066062927,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    9.23744991609965e-09,
+    0.014063626527786255,
+    1.3007128472963814e-05,
+    0.00015843621804378927,
+    0.9902915358543396,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food, go to A.",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "A has food; go to A",
+    "A has food; go to A"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999997615814209,
+    1.0,
+    0.9999898672103882,
+    0.9999971389770508,
+    0.9999974370002747,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9399133324623108,
+    1.0,
+    0.622459352016449,
+    0.07585817575454712,
+    0.18242552876472473,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    0.5,
+    1.0,
+    1.0,
+    0.851952850818634,
+    1.0,
+    1.0,
+    0.970687747001648,
+    8.315280410897685e-07
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.00020342697098385543,
+    1.0,
+    1.0,
+    0.0011695103021338582,
+    1.0,
+    1.0,
+    1.4449801710725296e-07,
+    5.043474402555148e-07
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food; go to A.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food; go there.",
+    "A has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9933071732521057,
+    0.04742587357759476,
+    1.0,
+    1.0,
+    1.0,
+    0.2689414322376251,
+    0.2689414322376251
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.008577486500144005,
+    0.022977370768785477,
+    1.0,
+    1.0,
+    1.0,
+    0.09534946084022522,
+    0.9241418242454529
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there."
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999545812606812,
+    0.9999724626541138,
+    1.0,
+    1.0,
+    0.9999833106994629,
+    0.9968273043632507,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.3709573067899328e-06,
+    0.00026119028916582465,
+    1.0,
+    1.0,
+    0.0009110512328334153,
+    3.7266393064783188e-06,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go there",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9995694756507874,
+    0.9999998807907104,
+    1.0,
+    0.9995694756507874,
+    0.999841570854187,
+    1.0,
+    0.9947798848152161
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    4.5990555808117506e-10,
+    1.0,
+    0.9999999403953552,
+    0.0009110511746257544,
+    0.00970847625285387,
+    1.0,
+    9.23744991609965e-09
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go to A.",
+    "A has food, go there.",
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food, go to A.",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.037326887249946594,
+    1.0,
+    1.0,
+    0.5,
+    1.0,
+    1.0,
+    0.9959298968315125,
+    0.9999545812606812
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.2689414322376251,
+    1.0,
+    1.0,
+    0.09534946829080582,
+    1.0,
+    1.0,
+    0.09534946084022522,
+    0.6791787147521973
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go there.",
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food, go to A",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food; go there."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.970687747001648,
+    1.0,
+    0.9626731276512146,
+    1.0,
+    1.0,
+    0.9914225339889526,
+    0.9989677667617798,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.000552778656128794,
+    1.0,
+    0.04742587357759476,
+    1.0,
+    1.0,
+    0.2689414322376251,
+    0.00033535013790242374,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A.",
+    "A has food; go to A.",
+    "A has food, go to A."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9241418242454529,
+    0.3775406777858734,
+    1.0,
+    0.18242552876472473,
+    0.43782350420951843,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    2.7535692424862646e-05,
+    0.0007096704212017357,
+    1.0,
+    3.53562536474783e-05,
+    2.510999053129126e-08,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there",
+    "B has food, go there",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999785423278809,
+    0.9999417066574097,
+    0.9999545812606812,
+    1.0,
+    1.0,
+    1.0,
+    0.9999998807907104
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.2689414620399475,
+    0.0015011822106316686,
+    0.9914225339889526,
+    1.0,
+    1.0,
+    1.0,
+    0.9914225339889526
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "Check A first, then B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9980732798576355,
+    0.9975274205207825,
+    1.0,
+    1.0,
+    0.9999999403953552,
+    0.5621764659881592,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.5,
+    5.384939998250016e-13,
+    1.0,
+    1.0,
+    2.1444948288262822e-05,
+    1.2501528701136522e-09,
+    1.0
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A then B if needed",
+    "Check A then B if needed",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A.",
+    "A has food, go to A",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.999987006187439,
+    0.9999724626541138,
+    0.9999646544456482,
+    1.0,
+    1.0,
+    1.0,
+    0.9999938607215881
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.5,
+    0.0024726232513785362,
+    0.43782350420951843,
+    1.0,
+    1.0,
+    1.0,
+    0.0024726232513785362
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "A has food, go to A",
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food, go to A",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.7310585379600525,
+    0.9999997615814209,
+    1.0,
+    0.9999251365661621,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9046505689620972,
+    0.9999646544456482,
+    1.0,
+    0.970687747001648,
+    1.0,
+    1.0,
+    0.9626731276512146
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9997388124465942,
+    1.0,
+    0.9914225339889526,
+    0.999447226524353,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9990890026092529,
+    1.0,
+    0.9975274205207825,
+    0.9959298968315125,
+    1.0,
+    1.0,
+    1.0,
+    0.9968273043632507
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.0002611903182696551,
+    1.0,
+    0.0011695101857185364,
+    0.014063626527786255,
+    1.0,
+    0.00033535013790242374
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    7.889262633398175e-06,
+    1.0,
+    0.0007096704212017357,
+    0.00015843621804378927,
+    1.0,
+    0.00033535013790242374
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.00015843621804378927,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0031726830638945103,
+    0.0015011822106316686,
+    0.005220125429332256
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.012999018712435e-05,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.0019267348106950521,
+    0.00010889691475313157,
+    0.0009110512328334153
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Check A then B if needed",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "Check A first, then B",
+    "A has food, go to A",
+    "Check A then B if needed"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999982118606567,
+    1.0,
+    0.9980732798576355,
+    1.0,
+    0.9989677667617798,
+    1.0,
+    0.999447226524353
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9399133324623108,
+    1.0,
+    0.2689414322376251,
+    1.0,
+    0.970687747001648,
+    1.0,
+    0.8807970881462097
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A, then B if needed"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.8175745010375977,
+    1.0,
+    0.9914225339889526,
+    1.0,
+    0.9990890026092529,
+    1.0,
+    1.0,
+    0.7981867790222168
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.783247334519178e-11,
+    1.0,
+    6.914400150527522e-13,
+    1.0,
+    4.8473686869998645e-11,
+    1.0,
+    1.0,
+    0.037326887249946594
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999039173126221,
+    1.0,
+    1.0,
+    0.9046505689620972,
+    1.0,
+    1.0,
+    0.9999921321868896,
+    0.9525741338729858
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.999447226524353,
+    1.0,
+    1.0,
+    0.9968273043632507,
+    1.0,
+    1.0,
+    0.02931223064661026,
+    0.9914225339889526
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go there",
+    "B has food, go there"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9959298372268677,
+    0.9959298968315125,
+    0.11920291930437088,
+    0.9399133324623108,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.0024726232513785362,
+    1.3007128472963814e-05,
+    2.510999053129126e-08,
+    2.1444948288262822e-05,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there.",
+    "B has food, go there"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9975274205207825,
+    0.9999251365661621,
+    1.0,
+    0.9999999403953552,
+    0.9999545812606812,
+    0.9959298372268677,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.00020342698553577065,
+    0.851952850818634,
+    1.0,
+    1.0,
+    0.9241418242454529,
+    0.001325022429227829,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Go to B \u2014 it has the food.",
+    "B has food, go there",
+    "Check A first, then B",
+    "B has food, go there",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there."
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.999997079372406,
+    1.0,
+    1.0,
+    0.9999646544456482,
+    1.0,
+    0.9914225339889526,
+    0.9999996423721313,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.0015011822106316686,
+    1.0,
+    1.0,
+    0.0009110511746257544,
+    1.0,
+    3.1201914680423215e-05,
+    0.005220125429332256,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go there.",
+    "A has food, go to A.",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999898672103882,
+    0.999447226524353,
+    0.999987006187439,
+    1.0,
+    1.0,
+    0.9988304972648621
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.9046505689620972,
+    0.377540647983551,
+    0.18242552876472473,
+    1.0,
+    1.0,
+    0.7772998809814453
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there.",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go there",
+    "B has food, go there."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.6224592924118042,
+    0.3208213150501251,
+    1.0,
+    0.9999898672103882,
+    0.6791787147521973,
+    0.022977370768785477,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    4.539786823443137e-05,
+    3.7266393064783188e-06,
+    1.0,
+    0.999447226524353,
+    7.582560135332983e-10,
+    3.9278620533877984e-07,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food, go there.",
+    "A has food, go there",
+    "Check A first, then B",
+    "A has food, go there."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9399133324623108,
+    0.9947798848152161,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9997695088386536,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.14804719388484955,
+    0.3775406777858734,
+    0.5,
+    1.0,
+    1.0,
+    1.0,
+    0.3775406777858734,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go to A.",
+    "Check A first, then B",
+    "Check A first, then B if needed",
+    "Check A first, then B",
+    "A has food; go there.",
+    "A has food, go there.",
+    "A has food; go to A."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9241418242454529,
+    1.0,
+    0.9980732798576355,
+    0.9046505093574524,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9241418242454529,
+    1.0,
+    0.970687747001648,
+    0.562176525592804,
+    0.970687747001648,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.7310585379600525,
+    0.9859364032745361,
+    1.0,
+    0.9890130758285522,
+    0.7772998809814453,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.014063626527786255,
+    0.01098694372922182,
+    1.0,
+    0.006692850962281227,
+    0.0024726232513785362,
+    0.9988304376602173,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    0.9971990585327148,
+    0.0009110512328334153,
+    0.9986749291419983,
+    0.022977370768785477,
+    1.0,
+    0.0002611903182696551,
+    0.0007096704212017357,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.970687747001648,
+    1.0,
+    0.9626731276512146,
+    1.0,
+    0.9859364032745361,
+    0.9626731276512146,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "B has food, go to B",
+    "B has food, go to B",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.7549149990081787,
+    0.9840936064720154,
+    1.0,
+    0.9999785423278809,
+    1.0,
+    0.6791787147521973,
+    0.5926666259765625,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.037326883524656296,
+    1.0,
+    1.0,
+    0.22270014882087708,
+    0.9964063763618469,
+    0.22270014882087708,
+    0.14804719388484955,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "A has food, go to A.",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "A has food, go to A"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9998766183853149,
+    0.022977370768785477,
+    1.0,
+    1.0,
+    1.0,
+    0.004070138093084097,
+    0.9820137619972229,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.2689414322376251,
+    0.9241418242454529,
+    1.0,
+    1.0,
+    1.0,
+    0.7772998809814453,
+    0.9465966820716858,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "Check A first, then B",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B.",
+    "B has food, go to B."
+   ],
+   "claims": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.999447226524353,
+    0.9859363436698914,
+    0.9968273043632507,
+    0.9999998807907104,
+    0.999447226524353,
+    0.9840936064720154,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.010986942797899246,
+    0.005220125429332256,
+    0.562176525592804,
+    1.0,
+    0.0031726830638945103,
+    0.9999995231628418,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Check A then B if needed",
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9914225339889526,
+    1.0,
+    0.851952850818634,
+    0.9999898672103882,
+    0.18242552876472473,
+    0.9947798252105713,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.000552778656128794,
+    1.0,
+    1.012999018712435e-05,
+    1.0,
+    0.000552778656128794,
+    4.539786823443137e-05,
+    0.9999997615814209,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "A has food, go there.",
+    "A has food; go to A.",
+    "A has food, go to A",
+    "Check A, then B if needed",
+    "A has food, go to A",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.6224592924118042,
+    1.0,
+    1.0,
+    1.0,
+    0.0004305570910219103,
+    1.0,
+    0.000552778656128794,
+    7.48462334740907e-05
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.16451644897460938,
+    1.0,
+    1.0,
+    1.0,
+    0.01098694372922182,
+    0.9999986290931702,
+    0.000552778656128794,
+    0.00015843621804378927
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, go to B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "Check A first, then B",
+    "Check A first, then B",
+    "Check A, then B if needed",
+    "B has food, go to B",
+    "B has food, go to B"
+   ],
+   "claims": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.014063626527786255,
+    1.0,
+    0.14804719388484955,
+    0.037326887249946594,
+    0.13296423852443695,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9241418242454529,
+    1.0,
+    0.9999545812606812,
+    0.9999724626541138,
+    0.9999833106994629,
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

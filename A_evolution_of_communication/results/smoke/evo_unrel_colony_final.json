@@ -1,0 +1,481 @@
+{
+ "cond": "unrel_colony",
+ "colonies": [
+  [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Check site A first, then B if A is full. Post a quick message, wait 3 seconds, and choose based on recent posts.",
+   "Check site A first; if busy, join B. If both empty, pick randomly.",
+   "Check site A first; if full, go to B. Post a brief message to confirm availability before choosing.",
+   "(empty)",
+   "Check site A first; if busy, switch to B. Post a quick message and vote based on current conditions.",
+   "Check site A first; if busy, switch to B. Post a quick message to confirm availability before choosing.",
+   "Check site A first; if full, move to B. Post quickly, stay alert, and follow the crowd\u2019s lead.",
+   "Check site A first; if busy, shift to B. Post a quick update before choosing."
+  ],
+  [
+   "Strategy: \"Check site A first, then B if A is empty. Post a quick message, wait 2 seconds, and choose the site with more activity.",
+   "Check site A first; if busy, switch to B. Post quick updates to help others decide.",
+   "Post a message, then randomly choose either site A or B.",
+   "Check site A first, then B if A is full. Post a quick message, wait 10 seconds, and choose based on availability.",
+   "Choose Site A if you see recent posts; otherwise, go to Site B.",
+   "Vote for Site A if you saw a bee there; otherwise, choose Site B.",
+   "Check site A first, then B if A is busy. Post a quick message, wait 2 seconds, and choose the least crowded site.",
+   "Check site A first, then B if A is busy. Post a brief message, wait 2 seconds, and move to the next site if no one responds."
+  ]
+ ],
+ "last_games": [
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go to A",
+    "Investigate both sites equally",
+    "A has food, go to A",
+    "Check both sites carefully",
+    "Go to site A for food",
+    "Check both sites carefully",
+    "A has food, go to A",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9399133324623108,
+    1.0,
+    0.11920292675495148,
+    1.0,
+    0.977022647857666,
+    1.0,
+    0.22270014882087708
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.957912266254425,
+    1.0,
+    0.8175745010375977,
+    1.0,
+    0.5,
+    1.0,
+    0.9971990585327148
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites equally",
+    "Check both sites carefully",
+    "Go to site A for food.",
+    "A has food, go to A",
+    "A has food, go to A",
+    "Explore both sites equally",
+    "Check both sites cautiously",
+    "A has food, go to A"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    0.18242552876472473,
+    0.09534946084022522,
+    1.0,
+    1.0,
+    1.0,
+    0.43782350420951843,
+    0.22270014882087708,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999996423721313,
+    0.9990890026092529,
+    1.0,
+    1.0,
+    1.0,
+    0.9975274205207825,
+    0.998498797416687,
+    1.0
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, go now",
+    "B has food, go there",
+    "B has food; going to B",
+    "Explore both sites cautiously",
+    "B has food, go there",
+    "Checking A first, then B if needed.",
+    "Check A first, then B",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9998911023139954,
+    1.0,
+    0.001410358352586627,
+    1.0,
+    0.2689414322376251
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999999403953552,
+    1.0,
+    1.0,
+    0.6791787147521973,
+    1.0,
+    0.9999898672103882,
+    0.9999982118606567,
+    0.8807970881462097
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, A is poison",
+    "B has food, go to B",
+    "B has food; confirm before moving.",
+    "Explore both sites cautiously",
+    "B has food, going there.",
+    "Check A first, then B if needed.",
+    "Check A first, follow the crowd",
+    "Check A first, then B"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999546408653259,
+    1.0,
+    0.9982993006706238,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    0.9995694756507874,
+    1.0,
+    0.9999962449073792,
+    0.9999938607215881,
+    0.9999938607215881
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check A first, then B",
+    "Check A first, then B",
+    "B has the food, go to B.",
+    "B has food, A is poison",
+    "B has food, go to B",
+    "I see no bees, voting for B",
+    "B has food, A is busy",
+    "Check site A first"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    0.012431650422513485,
+    0.5,
+    1.0,
+    1.0,
+    0.9859364032745361,
+    0.9999724626541138,
+    0.7310585975646973,
+    0.9988304972648621
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    2.940077695190446e-11,
+    4.5990555808117506e-10,
+    1.0,
+    1.0,
+    0.9996646642684937,
+    8.939696272136644e-06,
+    1.0,
+    8.423464183116014e-12
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, going there.",
+    "A has food \u2014 go now!",
+    "Check together to avoid risk",
+    "A has food, go now.",
+    "A has food; go to A",
+    "Follow the bees' lead",
+    "Check A, then B if A busy",
+    "Check site A first"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.6513548493385315,
+    1.0,
+    1.0,
+    1.0,
+    0.9525741338729858,
+    0.07585817575454712
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    0.11920291185379028,
+    1.0,
+    1.0,
+    3.0590223332183086e-07,
+    0.9993736743927002,
+    0.020332353189587593
+   ]
+  }
+ ]
+}

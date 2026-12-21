@@ -1,0 +1,481 @@
+{
+ "cond": "clonal_colony",
+ "colonies": [
+  [
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages.",
+   "Check both sites first, then choose the one with more messages."
+  ],
+  [
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal.",
+   "Check both sites first, then choose the one with more messages and a stronger signal."
+  ],
+  [
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post.",
+   "Check both sites first, then choose the one with more messages and a higher quality post."
+  ]
+ ],
+ "last_games": [
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go there",
+    "Check both sites first",
+    "A has food, go to A",
+    "Check both sites first",
+    "A has food, go there",
+    "Check both sites first",
+    "A has food, go there",
+    "Check both sites first"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999545812606812,
+    1.0,
+    0.9999785423278809,
+    0.9999151825904846,
+    0.9914225339889526,
+    1.0,
+    0.9999998807907104
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999992847442627,
+    0.977022647857666,
+    1.0,
+    0.999447226524353,
+    1.0,
+    0.9626731276512146,
+    1.0,
+    0.7310585379600525
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first",
+    "Check both sites first",
+    "A has food, go there",
+    "A has food, go there",
+    "A has food, go there",
+    "Check both sites first",
+    "Check both sites first",
+    "A has food, go there"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9980732798576355,
+    0.9525741338729858,
+    0.9999724626541138,
+    1.0,
+    0.9999598860740662,
+    0.9914225339889526,
+    0.7772998809814453,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9840936064720154,
+    0.9999996423721313,
+    1.0,
+    0.9999756813049316,
+    1.0,
+    0.9999995231628418,
+    0.9980732798576355,
+    1.0
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, strong signal",
+    "B has food, strong signal",
+    "B has food, strong signal",
+    "Check both sites first",
+    "B has food, strong signal",
+    "Check both sites first",
+    "Check both sites first",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999994039535522,
+    1.0,
+    1.0,
+    0.9669139981269836,
+    1.0,
+    0.9999997019767761,
+    1.0,
+    0.9999999403953552
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9989677667617798,
+    0.9998766183853149,
+    0.6791787147521973,
+    0.9999998807907104,
+    0.9999898672103882,
+    0.9986749887466431,
+    0.970687747001648
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, strong signal",
+    "B has food, strong signal",
+    "B has food, strong signal",
+    "Check both sites first",
+    "B has food, go there",
+    "Check both sites first",
+    "Check both sites first",
+    "Check both sites first."
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999039173126221,
+    1.0,
+    1.0,
+    0.9999151825904846,
+    1.0,
+    0.9914224743843079,
+    0.99919593334198,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    0.970687747001648,
+    1.0,
+    0.9859364032745361,
+    0.9999898672103882,
+    0.999995231628418
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites first",
+    "B has food, go there",
+    "B has food, go there",
+    "B has food, go now",
+    "Check both sites first \u2014 safety first",
+    "B has food, go there",
+    "Check both sites first"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9996646642684937,
+    0.9796676635742188,
+    1.0,
+    1.0,
+    1.0,
+    0.9998766183853149,
+    1.0,
+    0.9992903470993042
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.02595735713839531,
+    0.0002611903182696551,
+    1.0,
+    0.9978172779083252,
+    0.9999996423721313,
+    0.00012339458044152707,
+    1.0,
+    8.315280410897685e-07
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go there",
+    "A has food, go there!",
+    "Check both sites first.",
+    "A has food, go there",
+    "A has food, go there",
+    "Check both sites first",
+    "Check both sites first",
+    "Check both sites first"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9980732798576355,
+    1.0,
+    1.0,
+    0.9241418242454529,
+    0.9998766183853149,
+    0.9947798848152161
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999967217445374,
+    0.9999998211860657,
+    3.9278620533877984e-07,
+    1.0,
+    1.0,
+    0.0031726828310638666,
+    0.0002611903182696551,
+    0.00026119028916582465
+   ]
+  }
+ ]
+}

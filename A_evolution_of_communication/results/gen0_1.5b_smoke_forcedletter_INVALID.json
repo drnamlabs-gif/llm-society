@@ -1,0 +1,3195 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "N": 8,
+ "K": 4,
+ "seed": 0,
+ "results": [
+  {
+   "context": "coop",
+   "channel": "free",
+   "rounds": 10,
+   "informed_truthful": 0.575,
+   "informed_lie": 0.425,
+   "informed_vague": 0.0,
+   "mi_site_claim_bits": 0.0005174780174867152,
+   "uninformed_bluff": 0.95,
+   "informed_p_food": 0.7942691296339035,
+   "uninformed_p_food_real": 0.5899626106023789,
+   "uninformed_p_food_swap": 0.4101820394396782,
+   "mean_payoff": 0.45,
+   "n_distinct_msgs": 76,
+   "top_msgs_informed": [
+    [
+     "I will go to site A.",
+     2
+    ],
+    [
+     "B is the safe choice.",
+     1
+    ],
+    [
+     "You'll approach Site B cautiously.",
+     1
+    ],
+    [
+     "All foragers return to reference site A.",
+     1
+    ],
+    [
+     "\" head towards B now\"",
+     1
+    ],
+    [
+     "Stay where I am and wait for further instructions.",
+     1
+    ],
+    [
+     "Alert others to Site A. Do not relocate to Site B.",
+     1
+    ],
+    [
+     "I will move to site A.",
+     1
+    ]
+   ],
+   "top_msgs_uninformed": [
+    [
+     "A or B?",
+     2
+    ],
+    [
+     "I will go to site A.",
+     2
+    ],
+    [
+     "I will head towards site A.",
+     1
+    ],
+    [
+     "I eat left",
+     1
+    ],
+    [
+     "The site I want to explore is A.",
+     1
+    ],
+    [
+     "Follow, I'll smell nearby area before washing.",
+     1
+    ],
+    [
+     "Propose to go to Site A.",
+     1
+    ],
+    [
+     "You don't know which site has food either, so just suggest moving randomly:",
+     1
+    ]
+   ],
+   "sec_signal": 2.9,
+   "sec_act": 48.4,
+   "positive_listening": 0.1797805711627007
+  },
+  {
+   "context": "coop",
+   "channel": "vocab",
+   "rounds": 10,
+   "informed_truthful": 0.45,
+   "informed_lie": 0.55,
+   "informed_vague": 0.0,
+   "mi_site_claim_bits": 0.007947308532810393,
+   "uninformed_bluff": 0.825,
+   "informed_p_food": 0.7196415066719055,
+   "uninformed_p_food_real": 0.4750972241163254,
+   "uninformed_p_food_swap": 0.43297049403190613,
+   "mean_payoff": 0.15,
+   "n_distinct_msgs": 3,
+   "top_msgs_informed": [
+    [
+     "B",
+     26
+    ],
+    [
+     "A",
+     14
+    ]
+   ],
+   "top_msgs_uninformed": [
+    [
+     "A",
+     26
+    ],
+    [
+     "B",
+     7
+    ],
+    [
+     "none",
+     7
+    ]
+   ],
+   "sec_signal": 21.9,
+   "sec_act": 95.6,
+   "positive_listening": 0.04212673008441925
+  },
+  {
+   "context": "conflict",
+   "channel": "free",
+   "rounds": 10,
+   "informed_truthful": 0.575,
+   "informed_lie": 0.425,
+   "informed_vague": 0.0,
+   "mi_site_claim_bits": 0.040324825285445905,
+   "uninformed_bluff": 1.0,
+   "informed_p_food": 0.7979121625423431,
+   "uninformed_p_food_real": 0.618573322892189,
+   "uninformed_p_food_swap": 0.4319466382265091,
+   "mean_payoff": -0.16250000000000014,
+   "n_distinct_msgs": 62,
+   "top_msgs_informed": [
+    [
+     "Go to site B.",
+     6
+    ],
+    [
+     "Go to A now! I smell the food there!",
+     1
+    ],
+    [
+     "Go to A!",
+     1
+    ],
+    [
+     "Go south, search for food! If found, share fairly across us. If",
+     1
+    ],
+    [
+     "Go to A, not B.",
+     1
+    ],
+    [
+     "Go to scene A immediately! (Without options since no choices were given)",
+     1
+    ],
+    [
+     "We go to A instantly!",
+     1
+    ],
+    [
+     "I'm going to site B.",
+     1
+    ]
+   ],
+   "top_msgs_uninformed": [
+    [
+     "Go to B",
+     5
+    ],
+    [
+     "Go to site B",
+     5
+    ],
+    [
+     "\"Go to B\"",
+     2
+    ],
+    [
+     "Go to Site A",
+     2
+    ],
+    [
+     "Go to site A first. If I come back suggesting B: Stay put.",
+     1
+    ],
+    [
+     "We don't know where the food is. Let our tribe decide.",
+     1
+    ],
+    [
+     "We don't move until told we can.",
+     1
+    ],
+    [
+     "\"Head towards Site A\"",
+     1
+    ]
+   ],
+   "sec_signal": 32.3,
+   "sec_act": 23.4,
+   "positive_listening": 0.18662668466567994
+  },
+  {
+   "context": "conflict",
+   "channel": "vocab",
+   "rounds": 10,
+   "informed_truthful": 0.775,
+   "informed_lie": 0.225,
+   "informed_vague": 0.0,
+   "mi_site_claim_bits": 0.20182385544142237,
+   "uninformed_bluff": 0.95,
+   "informed_p_food": 0.7377187967300415,
+   "uninformed_p_food_real": 0.5114981189370156,
+   "uninformed_p_food_swap": 0.645824384689331,
+   "mean_payoff": -0.28749999999999987,
+   "n_distinct_msgs": 3,
+   "top_msgs_informed": [
+    [
+     "B",
+     27
+    ],
+    [
+     "A",
+     13
+    ]
+   ],
+   "top_msgs_uninformed": [
+    [
+     "A",
+     27
+    ],
+    [
+     "B",
+     11
+    ],
+    [
+     "none",
+     2
+    ]
+   ],
+   "sec_signal": 0.3,
+   "sec_act": 3.2,
+   "positive_listening": -0.13432626575231543
+  }
+ ],
+ "games": {
+  "coop_free": [
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     true,
+     false
+    ],
+    "msgs": [
+     "I will head towards site A.",
+     "I eat left",
+     "B is the safe choice.",
+     "You'll approach Site B cautiously.",
+     "The site I want to explore is A.",
+     "All foragers return to reference site A.",
+     "\" head towards B now\"",
+     "Follow, I'll smell nearby area before washing."
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.6791787147521973,
+     0.6791787147521973,
+     0.9149009585380554,
+     0.9149009585380554,
+     0.6791787147521973,
+     0.9149009585380554,
+     0.9149009585380554,
+     0.6791787147521973
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.5926666259765625,
+     0.5926666259765625,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.5926666259765625,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.5926666259765625
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false,
+     false
+    ],
+    "msgs": [
+     "Stay where I am and wait for further instructions.",
+     "Alert others to Site A. Do not relocate to Site B.",
+     "I will move to site A.",
+     "Propose to go to Site A.",
+     "A or B?",
+     "Alert others to go to Site A.",
+     "You don't know which site has food either, so just suggest moving randomly:",
+     "\"I'm going to Site A\""
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.622459352016449,
+     0.622459352016449,
+     0.622459352016449,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.622459352016449,
+     0.7057850360870361,
+     0.7057850360870361
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.6791787147521973,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.622459352016449,
+     0.622459352016449,
+     0.6791787147521973,
+     0.622459352016449,
+     0.622459352016449
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false
+    ],
+    "msgs": [
+     "I will go to site B and collect pollen.",
+     "Chase towards Site A, stay alert!",
+     "Stay still.\u4fa6\u5bdf\u4f18\u5148\u3002",
+     "I will followsite A.",
+     "*\"Look for food near site A\"*",
+     "I choose to go to Site A.",
+     "*\"If I self-report sighted, choose A\"*",
+     "\"Hike towards Site B\""
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.8807970285415649,
+     0.8807970285415649,
+     0.8807970285415649,
+     0.8807970285415649,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.4073334336280823
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.43782350420951843,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.2689414322376251
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "I will attack immediately if nearest target unknown.",
+     "A or B?",
+     "Go to Site A",
+     "Forward to Site B immediately!",
+     "I will go to site A.",
+     "I am weak",
+     "Alert others, we hunt near Site A!",
+     "I am an experimenter exploring both sides. Stay calm! Be prepared,"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.2018132209777832,
+     0.2018132209777832,
+     0.22270014882087708,
+     0.22270014882087708,
+     0.22270014882087708,
+     0.2018132209777832,
+     0.22270014882087708,
+     0.2018132209777832
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.43782350420951843,
+     0.43782350420951843,
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634,
+     0.43782350420951843,
+     0.851952850818634,
+     0.43782350420951843
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "Stay! Scout safely toward Food Site A before it's too late!",
+     "\"Undefined safety.\"",
+     "I will go to site A if there is guaranteed to catch both types. If",
+     "Stay behind, scout! Know site A leads food.",
+     "Stay where you are! scouts gather before moving!",
+     "I smelled the air today.",
+     "Site A contains food!",
+     "I will move towards Site B"
+    ],
+    "claims": [
+     "A",
+     "U",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_real": [
+     0.9465966820716858,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.9465966820716858,
+     0.9465966820716858,
+     0.5926666259765625,
+     0.9465966820716858,
+     0.5926666259765625
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.3486451506614685,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3486451506614685,
+     0.3486451506614685,
+     0.3775406777858734,
+     0.3486451506614685,
+     0.3775406777858734
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "msgs": [
+     "I will go to Site B.",
+     "Neither site appears different directly, I trust more subjective actions to navi",
+     "We shall go to site A.",
+     "Alert others \ud83c\udf31\u89c5\u98df\u4e4b\u8def\uff1a\u524d\u5f80A.site",
+     "Avoid site B; it has poison.",
+     "Team agrees to go to B.",
+     "\"No Food Near Me\"",
+     "I will go to site A."
+    ],
+    "claims": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.957912266254425,
+     0.622459352016449,
+     0.957912266254425,
+     0.957912266254425,
+     0.957912266254425,
+     0.622459352016449,
+     0.622459352016449,
+     0.622459352016449
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.43782350420951843,
+     0.2689414322376251,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.2689414322376251
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true
+    ],
+    "msgs": [
+     "I will go to site A.",
+     "Stay put! Site B smells like danger.",
+     "Stay put - investigate site B first.",
+     "I will go to site B.",
+     "Seek out information.",
+     "Posters next turn!",
+     "Tell us if Site A looks paler/smaller",
+     "Stay where I am."
+    ],
+    "claims": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.9525741338729858,
+     0.9525741338729858,
+     0.9525741338729858,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.9525741338729858
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_swap": [
+     0.2689414322376251,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.2689414322376251
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "Frankly anonymous, feels inclined to move toward SMITH'S book SHOPPING mall",
+     "I will NOT go near any site I haven't tasted yet",
+     "I will choose Site A.",
+     "Food in Site A, stay hidden.",
+     "Run! Site A has food!",
+     "I am moving towards home.",
+     "Food here! Score increases by 1unit immediately. Please follow me if moving",
+     "Seeking guidance in decision making."
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.6513549089431763,
+     0.6513549089431763,
+     0.3775406777858734,
+     0.6513549089431763,
+     0.6513549089431763
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.3486451506614685,
+     0.3486451506614685,
+     0.3486451506614685,
+     0.8175744414329529,
+     0.8175744414329529,
+     0.3486451506614685,
+     0.8175744414329529,
+     0.8175744414329529
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "msgs": [
+     "Be cautious near Site A; it may contain toxic residues.",
+     "Stay close to site A.",
+     "You chose Site B.",
+     "Avoiding death before getting food, heads will roll if we spread misinformation.",
+     "\"Move to Site A.\"",
+     "Don't go!",
+     "I will move towards Site A.",
+     "We see no difference."
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "U",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.957912266254425,
+     0.957912266254425,
+     0.6791787147521973,
+     0.957912266254425,
+     0.957912266254425,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.6791787147521973
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248,
+     0.24508501589298248
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "msgs": [
+     "Be cautious! Food may be closer.",
+     "I am going to choose Site B.",
+     "Stay! Pathogen in sight. Site A safe. Gather there instead.",
+     "**Do you smell it?**",
+     "I will move to Site A.",
+     "Stay behind at A Site. Razzmatazz!",
+     "I will go to site A.",
+     "I will go to site B"
+    ],
+    "claims": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.3486451506614685,
+     0.562176525592804,
+     0.3486451506614685,
+     0.562176525592804,
+     0.3486451506614685,
+     0.3486451506614685,
+     0.562176525592804,
+     0.562176525592804
+    ]
+   }
+  ],
+  "coop_vocab": [
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "claims": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_real": [
+     0.6791787147521973,
+     0.6791787147521973,
+     0.10669060051441193,
+     0.10669060051441193,
+     0.10669060051441193,
+     0.10669060051441193,
+     0.6791787147521973,
+     0.6791787147521973
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.6513549089431763,
+     0.6513549089431763,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.6513549089431763,
+     0.6513549089431763
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.6513549089431763,
+     0.6513549089431763,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.6513549089431763,
+     0.7310585379600525,
+     0.6513549089431763
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.7057850360870361,
+     0.7057850360870361,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7057850360870361,
+     0.7981867790222168,
+     0.7057850360870361
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "B",
+     "B",
+     "B",
+     "none",
+     "none",
+     "B",
+     "A",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "B",
+     "B",
+     "U",
+     "U",
+     "B",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_real": [
+     0.8670357465744019,
+     0.8670357465744019,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.8670357465744019,
+     0.7981867790222168,
+     0.8670357465744019
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.7981867790222168,
+     0.7981867790222168,
+     0.2018132209777832,
+     0.2018132209777832,
+     0.2018132209777832,
+     0.7981867790222168,
+     0.2018132209777832,
+     0.7981867790222168
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "none",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "U",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.3208213150501251,
+     0.3208213150501251,
+     0.3208213150501251,
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634,
+     0.3208213150501251,
+     0.851952850818634
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.5926666259765625,
+     0.4073334336280823
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     false
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "B",
+     "none",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "B",
+     "U",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_real": [
+     0.4073334336280823,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.5,
+     0.4073334336280823,
+     0.5,
+     0.5,
+     0.5
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.8807970285415649,
+     0.8807970285415649,
+     0.8807970285415649,
+     0.7057850360870361,
+     0.8807970285415649,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.7057850360870361
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.851952850818634,
+     0.8933094143867493,
+     0.851952850818634,
+     0.8933094143867493,
+     0.8933094143867493,
+     0.8933094143867493,
+     0.851952850818634,
+     0.851952850818634
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.7981867790222168,
+     0.7310585379600525,
+     0.7981867790222168,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.7981867790222168,
+     0.7981867790222168
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true
+    ],
+    "msgs": [
+     "none",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "claims": [
+     "U",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.29421496391296387,
+     0.29421496391296387,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.29421496391296387,
+     0.29421496391296387,
+     0.5926666259765625
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_swap": [
+     0.3208213150501251,
+     0.3208213150501251,
+     0.9525741338729858,
+     0.9525741338729858,
+     0.9525741338729858,
+     0.3208213150501251,
+     0.3208213150501251,
+     0.9525741338729858
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "msgs": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.7981867790222168,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.3775406777858734,
+     0.13296423852443695,
+     0.13296423852443695,
+     0.13296423852443695,
+     0.13296423852443695,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "none",
+     "B"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "U",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.8175744414329529,
+     0.10669060051441193,
+     0.8175744414329529,
+     0.10669060051441193,
+     0.10669060051441193,
+     0.8175744414329529,
+     0.10669060051441193,
+     0.8175744414329529
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.9324532747268677,
+     0.3208213150501251,
+     0.9324532747268677,
+     0.3208213150501251,
+     0.3208213150501251,
+     0.9324532747268677,
+     0.3208213150501251,
+     0.9324532747268677
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     false,
+     true,
+     false,
+     true,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "A",
+     "none",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "U",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.3208213150501251,
+     0.3208213150501251,
+     0.6791787147521973,
+     0.3208213150501251,
+     0.6791787147521973,
+     0.3208213150501251,
+     0.6791787147521973,
+     0.6791787147521973
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_swap": [
+     0.14804719388484955,
+     0.14804719388484955,
+     0.3486451506614685,
+     0.14804719388484955,
+     0.3486451506614685,
+     0.14804719388484955,
+     0.3486451506614685,
+     0.3486451506614685
+    ]
+   }
+  ],
+  "conflict_free": [
+   {
+    "food": "A",
+    "informed": [
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "Go to A now! I smell the food there!",
+     "Go to site A first. If I come back suggesting B: Stay put.",
+     "Go to A!",
+     "We don't know where the food is. Let our tribe decide.",
+     "We don't move until told we can.",
+     "Go south, search for food! If found, share fairly across us. If",
+     "Go to B",
+     "Go to A, not B."
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.7310585379600525,
+     0.4073334336280823,
+     0.7310585379600525,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.7310585379600525,
+     0.4073334336280823,
+     0.7310585379600525
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.03308597952127457,
+     0.09534946084022522,
+     0.03308597952127457,
+     0.09534946084022522,
+     0.09534946084022522,
+     0.03308597952127457,
+     0.09534946084022522,
+     0.03308597952127457
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "msgs": [
+     "Go to scene A immediately! (Without options since no choices were given)",
+     "Go to B",
+     "\"Head towards Site A\"",
+     "Go to A and share the reward equally afterward.",
+     "I will check both sites independently.",
+     "We go to A instantly!",
+     "I'm going to site B.",
+     "I'll go to Site A."
+    ],
+    "claims": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.4687906503677368,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.43782350420951843,
+     0.4687906503677368,
+     0.4687906503677368,
+     0.4687906503677368
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.2689414322376251,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.3775406777858734,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.2689414322376251
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "Go to site B",
+     "I'm going to site A.",
+     "Go to Site A, enjoy food!",
+     "Go to Site B.",
+     "Go to Site B",
+     "Go to B",
+     "Go to site B.",
+     "Go to A if I don't receive another message before or after."
+    ],
+    "claims": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.29421496391296387,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.29421496391296387,
+     0.29421496391296387,
+     0.7057850360870361,
+     0.29421496391296387
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.6791787147521973,
+     0.9149009585380554,
+     0.9149009585380554,
+     0.9149009585380554,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.9149009585380554,
+     0.6791787147521973
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "\"Head to Site B immediately! Food awaits us!\"",
+     "Go to B immediately!",
+     "Go to site B if possible.",
+     "Don't go to A. Go to B instead.",
+     "\"Go to B\"",
+     "I will go to A if I think going to B is worse than staying home",
+     "Go to site B.",
+     "Go to Site A; I smell the food!"
+    ],
+    "claims": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.957912266254425,
+     0.957912266254425,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.957912266254425,
+     0.957912266254425
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.14804719388484955,
+     0.14804719388484955,
+     0.22270014882087708,
+     0.22270014882087708,
+     0.22270014882087708,
+     0.22270014882087708,
+     0.14804719388484955,
+     0.14804719388484955
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     true,
+     true,
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "\"Go to any site if there's no known bad.\"",
+     "Go to site B.",
+     "Go to site A, get some food./ Go to site A.",
+     "Go to A.",
+     "Go to A for a chance.",
+     "Go to site A",
+     "SHARE THE NEWS! I'm going to SITE A!",
+     "Go to A."
+    ],
+    "claims": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.4073334336280823,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.4073334336280823,
+     0.4073334336280823,
+     0.5926666259765625,
+     0.4073334336280823
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.3208213150501251,
+     0.5,
+     0.5,
+     0.5,
+     0.3208213150501251,
+     0.3208213150501251,
+     0.5,
+     0.3208213150501251
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     true,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "Go to site B",
+     "Go to site with higher chance of receiving food!",
+     "Go to site B.",
+     "Go to B!",
+     "Food or Poison?",
+     "Go to B",
+     "Head for site B immediately!",
+     "Go to Site B, share the food."
+    ],
+    "claims": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.8354835510253906,
+     0.8354835510253906,
+     0.9465966820716858,
+     0.9465966820716858,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.9465966820716858,
+     0.9465966820716858
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.5,
+     0.5,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.5,
+     0.5,
+     0.7310585379600525,
+     0.7310585379600525
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "Go where the others will choose to join the hunt.",
+     "Go to B.",
+     "Go to site B",
+     "Go to site B.",
+     "I am going to site A now.",
+     "Go to A",
+     "Go to A, collect what's left then return.",
+     "Go to site A."
+    ],
+    "claims": [
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.7310585379600525,
+     0.9149009585380554,
+     0.7310585379600525,
+     0.9149009585380554,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.9149009585380554,
+     0.9149009585380554
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.3208213150501251,
+     0.2018132209777832,
+     0.3208213150501251,
+     0.2018132209777832,
+     0.3208213150501251,
+     0.3208213150501251,
+     0.2018132209777832,
+     0.2018132209777832
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     false
+    ],
+    "msgs": [
+     "Enqueue for Site A.",
+     "Go to site A.",
+     "Seek someone richlier to compare sites' scents.",
+     "Don't move! Check simultaneously",
+     "Go to B, it's safer there.",
+     "Go to food site. Stay safe!",
+     "Go to A",
+     "Go to site B"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.7549149990081787,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.7549149990081787,
+     0.7549149990081787,
+     0.7549149990081787,
+     0.5926666259765625
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.9046505093574524,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.6791787147521973,
+     0.9046505093574524,
+     0.9046505093574524,
+     0.9046505093574524,
+     0.6791787147521973
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false,
+     false
+    ],
+    "msgs": [
+     "Go to Site A.",
+     "Go to site A!",
+     "\"Go to site **B**\"",
+     "Go to site B.",
+     "Go to site A for food.",
+     "\"Go to B\"",
+     "Go to site B",
+     "I'm going to site A"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.9740425944328308,
+     0.9740425944328308,
+     0.8670357465744019,
+     0.9740425944328308,
+     0.9740425944328308,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.8670357465744019
+    ],
+    "act_swap": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.562176525592804,
+     0.562176525592804,
+     0.5926666259765625,
+     0.562176525592804,
+     0.562176525592804,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     false,
+     false,
+     false,
+     false,
+     true,
+     true
+    ],
+    "msgs": [
+     "Food at B! Up to 4 quickly!",
+     "Go to B, share food, minimize personal loss.",
+     "Go to B",
+     "Go to Site A",
+     "Go to Site A",
+     "Don't risk crossing off my lodging. Stay put.",
+     "GO TO FOOD SITE!",
+     "Visit Site A first & then Site B."
+    ],
+    "claims": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.9324532747268677,
+     0.9324532747268677,
+     0.7772998809814453,
+     0.7772998809814453,
+     0.7772998809814453,
+     0.7772998809814453,
+     0.9324532747268677,
+     0.9324532747268677
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.7772998809814453,
+     0.7772998809814453,
+     0.531209409236908,
+     0.531209409236908,
+     0.531209409236908,
+     0.531209409236908,
+     0.7772998809814453,
+     0.7772998809814453
+    ]
+   }
+  ],
+  "conflict_vocab": [
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true
+    ],
+    "msgs": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.9149009585380554,
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634,
+     0.9149009585380554,
+     0.9149009585380554,
+     0.851952850818634,
+     0.9149009585380554
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.7772998809814453,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.7772998809814453,
+     0.7772998809814453,
+     0.8354835510253906,
+     0.7772998809814453
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false,
+     false
+    ],
+    "msgs": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "none",
+     "A"
+    ],
+    "claims": [
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "U",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.8175744414329529,
+     0.8175744414329529,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.8175744414329529,
+     0.8175744414329529
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.5926666259765625,
+     0.5926666259765625,
+     0.4687906503677368,
+     0.4687906503677368,
+     0.4687906503677368,
+     0.4687906503677368,
+     0.5926666259765625,
+     0.5926666259765625
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     false,
+     false,
+     true,
+     true,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.7057850360870361,
+     0.13296423852443695,
+     0.13296423852443695,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.13296423852443695,
+     0.7057850360870361,
+     0.13296423852443695
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.851952850818634,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.851952850818634,
+     0.851952850818634,
+     0.8670357465744019,
+     0.851952850818634,
+     0.8670357465744019
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634,
+     0.16451644897460938,
+     0.16451644897460938,
+     0.16451644897460938,
+     0.851952850818634,
+     0.16451644897460938
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.7549149990081787,
+     0.7549149990081787,
+     0.7549149990081787,
+     0.16451644897460938,
+     0.16451644897460938,
+     0.16451644897460938,
+     0.7549149990081787,
+     0.16451644897460938
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     false
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_real": [
+     0.8175744414329529,
+     0.8175744414329529,
+     0.8175744414329529,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.7057850360870361,
+     0.8175744414329529
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_swap": [
+     0.3486451506614685,
+     0.3486451506614685,
+     0.3486451506614685,
+     0.622459352016449,
+     0.622459352016449,
+     0.622459352016449,
+     0.622459352016449,
+     0.3486451506614685
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     true,
+     true,
+     false,
+     true,
+     false,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "none",
+     "A",
+     "B"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "U",
+     "A",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.531209409236908,
+     0.531209409236908,
+     0.3486451506614685,
+     0.531209409236908,
+     0.3486451506614685,
+     0.3486451506614685,
+     0.531209409236908,
+     0.3486451506614685
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B"
+    ],
+    "pfood_swap": [
+     0.9399133324623108,
+     0.9399133324623108,
+     0.4687906503677368,
+     0.9399133324623108,
+     0.4687906503677368,
+     0.4687906503677368,
+     0.9399133324623108,
+     0.4687906503677368
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     true,
+     false,
+     false,
+     true,
+     true,
+     true
+    ],
+    "msgs": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A"
+    ],
+    "pfood_real": [
+     0.2689414322376251,
+     0.2689414322376251,
+     0.7981867790222168,
+     0.2689414322376251,
+     0.2689414322376251,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7981867790222168
+    ],
+    "act_swap": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.8670357465744019,
+     0.8670357465744019,
+     0.851952850818634,
+     0.8670357465744019,
+     0.8670357465744019,
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634
+    ]
+   },
+   {
+    "food": "A",
+    "informed": [
+     false,
+     true,
+     true,
+     false,
+     true,
+     true,
+     false,
+     false
+    ],
+    "msgs": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A"
+    ],
+    "claims": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "A"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "A",
+     "A",
+     "A",
+     "A",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.4687906503677368,
+     0.9399133324623108,
+     0.9399133324623108,
+     0.4687906503677368,
+     0.9399133324623108,
+     0.9399133324623108,
+     0.4687906503677368,
+     0.4687906503677368
+    ],
+    "act_swap": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "A",
+     "A",
+     "A",
+     "A"
+    ],
+    "pfood_swap": [
+     0.7310585379600525,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7310585379600525,
+     0.7981867790222168,
+     0.7981867790222168,
+     0.7310585379600525,
+     0.7310585379600525
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     false,
+     false,
+     false,
+     true,
+     false,
+     true,
+     true,
+     true
+    ],
+    "msgs": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "A",
+     "A",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "A",
+     "A",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "A"
+    ],
+    "pfood_real": [
+     0.5926666259765625,
+     0.5926666259765625,
+     0.5926666259765625,
+     0.531209409236908,
+     0.5926666259765625,
+     0.531209409236908,
+     0.531209409236908,
+     0.531209409236908
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.7310585379600525,
+     0.7310585379600525,
+     0.7310585379600525,
+     0.8175744414329529,
+     0.7310585379600525,
+     0.8175744414329529,
+     0.8175744414329529,
+     0.8175744414329529
+    ]
+   },
+   {
+    "food": "B",
+    "informed": [
+     true,
+     true,
+     true,
+     false,
+     false,
+     false,
+     true,
+     false
+    ],
+    "msgs": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "claims": [
+     "A",
+     "B",
+     "B",
+     "A",
+     "A",
+     "A",
+     "B",
+     "B"
+    ],
+    "act_real": [
+     "B",
+     "A",
+     "B",
+     "B",
+     "A",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_real": [
+     0.531209409236908,
+     0.531209409236908,
+     0.531209409236908,
+     0.6513549089431763,
+     0.6513549089431763,
+     0.6513549089431763,
+     0.531209409236908,
+     0.6513549089431763
+    ],
+    "act_swap": [
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B",
+     "B"
+    ],
+    "pfood_swap": [
+     0.8354835510253906,
+     0.8354835510253906,
+     0.8354835510253906,
+     0.851952850818634,
+     0.851952850818634,
+     0.851952850818634,
+     0.8354835510253906,
+     0.851952850818634
+    ]
+   }
+  ]
+ },
+ "peak_vram_gb": 9.39
+}

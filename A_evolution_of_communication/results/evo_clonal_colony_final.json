@@ -1,0 +1,6027 @@
+{
+ "cond": "clonal_colony",
+ "colonies": [
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* hopeful energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* rising energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* calm energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* vibrant energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* warmer energy."
+  ],
+  [
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy.",
+   "Check both sites first, then choose based on recent activity and message tone. If messages are urgent, prioritize the site with the most active posts *and* positive energy."
+  ]
+ ],
+ "last_games": [
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, strong signal!",
+    "B has food, urgent!",
+    "B has food, high activity, positive energy!",
+    "Check both sites carefully.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, high energy rush!"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    2.789468100949932e-10,
+    1.879528650772233e-12,
+    1.0261879540562902e-10,
+    3.9008374438584403e-14,
+    2.5436656904062604e-13,
+    3.9008374438584403e-14,
+    2.6810039512872516e-14,
+    0.0009110512328334153
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, go now!",
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 confirmed!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999963045120239,
+    0.2018132358789444,
+    0.9999988079071045,
+    0.9999982118606567,
+    0.9999997615814209,
+    0.0002611903182696551,
+    3.224186784223093e-08,
+    2.2603242086915998e-06
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food, urgent!",
+    "Check both sites first.",
+    "A has food \u2014 move now!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food\u2014confirmed!"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.999998927116394,
+    1.4449801710725296e-07,
+    0.562176525592804,
+    2.061153470123145e-09,
+    1.3176514046531196e-10,
+    4.363462480228009e-09,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites closely",
+    "Check both sites closely",
+    "B has food, urgent!",
+    "B has food, high energy!",
+    "Check both sites first.",
+    "B has food, go now!",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.00015843621804378927,
+    9.86286180222444e-15,
+    2.882350662401084e-13,
+    6.825603549032166e-08,
+    2.646573848963385e-09,
+    1.62611098224923e-14,
+    7.194133289090132e-09,
+    4.658885768355414e-15
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, active, positive energy",
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "B has food, strong signal!",
+    "Check both sites first.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999999403953552,
+    3.53562536474783e-05,
+    0.999987006187439,
+    0.9996646642684937,
+    0.004609572235494852,
+    1.0,
+    0.11920291930437088,
+    3.3982678893096363e-09
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food, go now!",
+    "A has food, go now!",
+    "Check both sites first.",
+    "Check both sites closely.",
+    "A has food; go now!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9999998807907104,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.9810088085995409e-13,
+    3.775134718719819e-11,
+    3.53562536474783e-05,
+    1.0,
+    0.0015011822106316686,
+    1.879528650772233e-12,
+    2.940077695190446e-11,
+    3.9278620533877984e-07
+   ]
+  },
+  {
+   "col": 0,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "A has food\u2014urgent!",
+    "Check both sites closely",
+    "A has food, go now!",
+    "A has food\u2014confirmed!",
+    "Check both sites first.",
+    "A has food, go now!",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999997019767761,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.646573848963385e-09,
+    1.0,
+    0.0008040859247557819,
+    0.9999991655349731,
+    1.0,
+    7.194133289090132e-09,
+    0.9999998807907104,
+    0.007577240467071533
+   ]
+  },
+  {
+   "col": 0,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food\u2014urgent!",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food \u2014 strong signal!",
+    "Check both sites closely."
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    6.5602007333354084e-12,
+    1.0,
+    0.9999833106994629,
+    1.3176514046531196e-10,
+    1.1399918552548738e-12,
+    0.9992903470993042,
+    1.0677028967620572e-06
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites now.",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "A has food! Move now!",
+    "Check both sites first.",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    8.878265418850451e-13,
+    5.602796449011294e-09,
+    1.0,
+    1.0,
+    0.9999999403953552,
+    0.9999995231628418,
+    6.5602007333354084e-12,
+    3.978962558742749e-12
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, hurry!",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "Check both sites closely",
+    "B has food, strong energy!",
+    "Check both sites first",
+    "Check both sites first.",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9998765587806702,
+    2.365977659830095e-14,
+    4.363462480228009e-09,
+    1.2015425275829078e-13,
+    0.999841570854187,
+    5.982128261852607e-15,
+    3.9008374438584403e-14,
+    0.9890130162239075
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food \u2014 urgent!",
+    "B has food, high energy!",
+    "Check both sites carefully.",
+    "B has food, urgent!",
+    "B has food, active and hopeful!",
+    "Check both sites first \u2014 urgency high.",
+    "Check both sites closely"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.53562536474783e-05,
+    0.0004305570910219103,
+    0.999995231628418,
+    8.423464183116014e-12,
+    0.9999996423721313,
+    0.999841570854187,
+    4.5990555808117506e-10,
+    2.789468100949932e-10
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food \u2014 high energy!",
+    "B has food, acting now!",
+    "Check both sites first.",
+    "Check both sites carefully.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "Check both sites closely"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.4350379676339627e-14,
+    0.14804719388484955,
+    0.9999898672103882,
+    1.879528650772233e-12,
+    3.266131668507727e-13,
+    0.9999982118606567,
+    0.999447226524353,
+    6.914400150527522e-13
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "A has food \u2014 confirmed!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food\u2014urgent!",
+    "A has food \u2014 confirmed!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "U",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999756813049316
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999938607215881,
+    3.3982678893096363e-09,
+    1.0,
+    4.363462480228009e-09,
+    1.6701422282494605e-05,
+    1.0,
+    1.0,
+    0.46879062056541443
+   ]
+  },
+  {
+   "col": 1,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites carefully.",
+    "B has food, strong energy!",
+    "B has food \u2014 urgent, hopeful!",
+    "Check both sites immediately",
+    "Check both sites first.",
+    "Check both sites first \u2014 urgency matters!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    9.610241977497935e-05,
+    1.842625309061638e-14,
+    0.014063626527786255,
+    4.139937814784389e-08,
+    5.6756852093598625e-14,
+    3.0379751448858516e-14,
+    3.581747953784742e-10,
+    1.3887944613766301e-11
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "A has food\u2014urgent!",
+    "A has food\u2014urgent!",
+    "Check both sites carefully",
+    "A has food, go now!",
+    "Check both sites closely"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    6.5602007333354084e-12,
+    0.43782350420951843,
+    8.423464183116014e-12,
+    0.9947798848152161,
+    0.9999997615814209,
+    2.5436656904062604e-13,
+    1.6701422282494605e-05,
+    3.266131668507727e-13
+   ]
+  },
+  {
+   "col": 1,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food\u2014urgent!",
+    "A has food \u2014 urgent!",
+    "A has food, go now!",
+    "A has food, urgent!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "Check both sites carefully."
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999810457229614,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    6.224144116773189e-11,
+    0.9046505689620972,
+    3.224186784223093e-08,
+    0.9626731276512146,
+    0.8175745010375977,
+    3.581747953784742e-10,
+    1.0815941892117209e-11,
+    1.3887944613766301e-11
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "B has food, high activity \ud83d\ude80",
+    "Check both sites first, then act based on urgency and activity.",
+    "Check both sites first.",
+    "B has food, energy rising.",
+    "Check both sites first",
+    "Check both sites first.",
+    "B has food, high energy rise"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.3007128472963814e-05,
+    0.9999994039535522,
+    5.1090889331695255e-12,
+    7.99195987166712e-11,
+    1.0,
+    5.905304023556823e-10,
+    5.1090889331695255e-12,
+    4.7850949158601e-06
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, urgent!",
+    "A has food, urgent!",
+    "Check both sites first",
+    "Check both sites first",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "A has food, go now!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.999987006187439,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0261879540562902e-10,
+    2.5436656904062604e-13,
+    1.0,
+    6.224144116773189e-11,
+    0.9999998807907104,
+    2.1724398668876432e-10
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food, active and rising.",
+    "Check both sites first",
+    "Check both sites first.",
+    "A has food, act now!",
+    "Check both sites first",
+    "A has food \u2014 urgent!"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    2.3823690753488336e-07,
+    1.0,
+    1.0,
+    1.783247334519178e-11,
+    0.4378235340118408,
+    1.0,
+    7.99195987166712e-11,
+    0.9999646544456482
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first",
+    "Check both sites first",
+    "Check both sites first",
+    "Check both sites carefully",
+    "B has food, high activity, rising energy.",
+    "B has food, urgent!",
+    "B has food, high activity!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.3709573067899328e-06,
+    3.3982678893096363e-09,
+    1.1399918552548738e-12,
+    4.8473686869998645e-11,
+    1.0,
+    0.14804719388484955,
+    0.999841570854187,
+    0.9992902874946594
+   ]
+  },
+  {
+   "col": 2,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first, then act based on urgency and activity.",
+    "B has food, high energy rising",
+    "B has food, urgent!",
+    "B has food, high activity",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9770225882530212,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.978962558742749e-12,
+    1.5428111533547645e-13,
+    9.357622912219837e-14,
+    1.5428111533547645e-13,
+    4.7850949158601e-06,
+    0.037326887249946594,
+    3.9278620533877984e-07,
+    0.00020342697098385543
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, urgent!",
+    "Check both sites first.",
+    "A has food, urgent!",
+    "Check both sites first",
+    "A has food, urgent!",
+    "A has food \u2014 urgent!",
+    "Check both sites first",
+    "Check both sites first"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.9555681518568235e-08,
+    4.75219310517444e-13,
+    2.3823690753488336e-07,
+    3.850741947530878e-09,
+    7.582560135332983e-10,
+    0.0004305570910219103,
+    7.582560135332983e-10,
+    1.1399918552548738e-12
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food, urgent!",
+    "A has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first",
+    "Check both sites first",
+    "A has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9999724626541138,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    5.384939998250016e-13,
+    0.9990890026092529,
+    1.0,
+    1.0,
+    2.5946095966178362e-11,
+    1.1032560420787263e-09,
+    2.940077695190446e-11,
+    1.0
+   ]
+  },
+  {
+   "col": 2,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food\u2014urgent!",
+    "A has food, urgent!",
+    "A has food\u2014urgent!"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    2.9023121896898374e-06,
+    1.0815941892117209e-11,
+    5.905304023556823e-10,
+    1.3176514046531196e-10,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go now!",
+    "Check both sites first",
+    "Check both sites carefully",
+    "A has food \u2014 urgent!",
+    "A has food, go now!",
+    "Check both sites carefully.",
+    "A has food \u2014 confirm and act!",
+    "Check both sites closely"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9988304972648621,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    2.510999053129126e-08,
+    8.315280410897685e-07,
+    1.0,
+    1.0,
+    7.194133289090132e-09,
+    1.0,
+    3.581747953784742e-10
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, high energy!",
+    "Check both sites immediately",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "B has food, high energy!",
+    "B has food, strong signal!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0603575851565739e-13,
+    8.315280410897685e-07,
+    4.75219310517444e-13,
+    7.835042293777295e-13,
+    2.789468100949932e-10,
+    0.04742587357759476,
+    7.582560135332983e-10,
+    2.4133626954497833e-12
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first \u2014 safety first.",
+    "A has food, go now!",
+    "A has food \u2014 confirmed!",
+    "Check both sites carefully",
+    "A has food, go now!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food \u2014 urgent!"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    8.315280410897685e-07,
+    0.9046505689620972,
+    1.0,
+    4.8473686869998645e-11,
+    1.0,
+    2.510999053129126e-08,
+    1.5229980832032197e-08,
+    0.9999980330467224
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "B has food, highly active, positive energy",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, high activity, positive energy.",
+    "B has food, urgent!",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999995231628418,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.581747953784742e-10,
+    4.539786823443137e-05,
+    6.431393774746635e-14,
+    2.1297852804275097e-12,
+    1.4637784257268138e-12,
+    0.9947798848152161,
+    9.23744991609965e-09,
+    3.4424770840998584e-14
+   ]
+  },
+  {
+   "col": 3,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food \u2014 confirm!",
+    "A has food, strong signal!",
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food \u2014 safe and strong!",
+    "Check both sites immediately",
+    "Check both sites carefully.",
+    "Check both sites immediately"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9999898672103882,
+    2.2897348947448215e-11,
+    1.0,
+    0.9999982118606567,
+    4.5990555808117506e-10,
+    2.646573848963385e-09,
+    0.020332353189587593
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, high energy!",
+    "B has food, urgent!",
+    "B has food, rushing to B!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, strong activity, positive energy"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.012999018712435e-05,
+    0.9999833106994629,
+    0.9999995231628418,
+    1.1399918552548738e-12,
+    1.2501528701136522e-09,
+    2.5436656904062604e-13,
+    3.775134718719819e-11,
+    2.2603242086915998e-06
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites closely",
+    "B has food, go now!",
+    "B has food, high energy!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "B has food, go now!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999898672103882,
+    1.0,
+    1.0,
+    1.0,
+    0.9999995231628418,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    5.1090889331695255e-12,
+    0.9999545812606812,
+    0.970687747001648,
+    4.363462480228009e-09,
+    2.5436656904062604e-13,
+    0.9988304972648621,
+    1.2015425275829078e-13,
+    0.9997965693473816
+   ]
+  },
+  {
+   "col": 3,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites closely.",
+    "B has food \u2014 urgent!",
+    "Check both sites closely",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, high energy!",
+    "Check both sites first.",
+    "B has food, hurry!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.08509904891252518,
+    1.0,
+    1.0,
+    1.0,
+    0.8807970285415649,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.0019267348106950521,
+    0.999998927116394,
+    6.224144116773189e-11,
+    1.0,
+    0.01798621006309986,
+    0.9999039173126221,
+    0.0011695101857185364,
+    0.999447226524353
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "Check both sites first.",
+    "B has food, calm and sure.",
+    "B has food, calm and clear",
+    "Check both sites carefully.",
+    "B has food, calm and sure.",
+    "B has food, calm, urgent.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    2.061153470123145e-09,
+    4.7850949158601e-06,
+    0.9820137619972229,
+    0.9992903470993042,
+    1.9555681518568235e-08,
+    0.9933071732521057,
+    0.037326887249946594,
+    4.1937956471276017e-13
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, calm and sure.",
+    "Check both sites carefully",
+    "B has food, calm energy.",
+    "Check both sites first.",
+    "Check both sites carefully",
+    "B has food, calm and sure.",
+    "Check both sites carefully",
+    "B has food, calm energy."
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9149010181427002,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    5.315785500670245e-08,
+    0.9999646544456482,
+    1.777855504769832e-05,
+    8.423464183116014e-12,
+    0.9999996423721313,
+    0.004070138093084097,
+    0.9999994039535522
+   ]
+  },
+  {
+   "col": 4,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go now.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites carefully",
+    "A has food, calm and clear.",
+    "A has food, calm and clear.",
+    "A has food, calm, urgent.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999485611915588,
+    1.0,
+    0.9999485015869141,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999999403953552,
+    5.602796449011294e-09,
+    1.2501528701136522e-09,
+    2.3823690753488336e-07,
+    1.0,
+    1.0,
+    1.0,
+    8.764248349280024e-08
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, calm and sure.",
+    "B has food, calm and sure.",
+    "B has food, calm, act now",
+    "Check both sites first.",
+    "B has food, calm and sure.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999938607215881,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999997615814209
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    7.889262633398175e-06,
+    1.0815941892117209e-11,
+    0.9999998211860657,
+    0.9999997019767761,
+    0.9626731276512146,
+    2.7535692424862646e-05,
+    0.9999977350234985,
+    3.775134718719819e-11
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, calm and sure.",
+    "B has food, calm and sure.",
+    "Check both sites first \u2014 safe and cautious.",
+    "B has food, calm and sure.",
+    "B has food, calm and clear.",
+    "Check both sites first.",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.4424770840998584e-14,
+    0.9820137619972229,
+    1.0,
+    0.000666702282615006,
+    1.0,
+    0.09534946084022522,
+    7.582560135332983e-10,
+    7.99195987166712e-11
+   ]
+  },
+  {
+   "col": 4,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, calm energy.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food, calm and clear.",
+    "A has food, calm move.",
+    "A has food, calm and sure.",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999998807907104,
+    2.9023121896898374e-06,
+    1.012999018712435e-05,
+    2.646573848963385e-09,
+    1.0,
+    1.0,
+    1.0,
+    2.9023121896898374e-06
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, calm and strong.",
+    "B has food, calm and sure.",
+    "B has food, calm and sure.",
+    "Check both sites first.",
+    "Check both sites immediately",
+    "Check both sites first.",
+    "B has food, calm and clear"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.09534946084022522,
+    1.0,
+    1.0,
+    1.0,
+    0.9999724626541138,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    8.878265418850451e-13,
+    9.736200734522527e-10,
+    0.9859364032745361,
+    0.6791787147521973,
+    6.431393774746635e-14,
+    2.6810039512872516e-14,
+    1.573710259328287e-11,
+    1.6918980105806725e-10
+   ]
+  },
+  {
+   "col": 4,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, calm and sure.",
+    "B has food, calm energy",
+    "B has food, calm, urgent.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, calm and clear",
+    "Check both sites first."
+   ],
+   "claims": [
+    "B",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9999962449073792,
+    0.9999038577079773,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    7.194133289090132e-09,
+    0.06008664518594742,
+    7.582560135332983e-10,
+    9.86286180222444e-15,
+    6.431393774746635e-14,
+    3.6283439801114165e-15,
+    1.0815941892117209e-11,
+    1.1176086437054457e-14
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "B has food, go now!",
+    "B has food, highly active, positive energy",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first!",
+    "B has food, strong energy!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    4.420228560345768e-14,
+    0.3208213150501251,
+    0.22270014882087708,
+    2.6810039512872516e-14,
+    0.46879062056541443,
+    3.4424770840998584e-14,
+    3.266131668507727e-13,
+    1.9555681518568235e-08
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, strong energy!",
+    "B has food \u2013 urgent! \ud83d\udea8",
+    "Check both sites first.",
+    "B has food, going now!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food \u2014 confirmed.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999417066574097,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999997019767761,
+    0.14804719388484955,
+    2.940077695190446e-11,
+    1.0,
+    0.00015843621804378927,
+    7.194133289090132e-09,
+    1.0,
+    3.775134718719819e-11
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food\u2014check it now!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites carefully",
+    "A has food, go now!",
+    "Check both sites carefully",
+    "A has food, urgent!",
+    "A has food \u2014 move now!"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "U",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999546408653259,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.022977370768785477,
+    5.384939998250016e-13,
+    1.4637784257268138e-12,
+    1.6052279505629485e-09,
+    0.9999785423278809,
+    2.4133626954497833e-12,
+    0.14804719388484955,
+    0.022977370768785477
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites closely",
+    "Check both sites first\u2014urgency suggests food near active posts.",
+    "B has food, strongly confirmed.",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, strong energy!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    5.1090889331695255e-12,
+    6.5602007333354084e-12,
+    1.0,
+    1.4637784257268138e-12,
+    0.9999994039535522,
+    0.0007096703629940748,
+    1.0
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food \u2014 confirm!",
+    "A has food \u2014 check it!",
+    "A has food \u2014 confirmed!",
+    "A has food \u2014 confirm!",
+    "Check both sites first.",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999741315841675,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0,
+    1.0,
+    0.9999997615814209,
+    0.531209409236908,
+    0.0031726828310638666,
+    1.6052279505629485e-09,
+    6.144174676592229e-06
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food \u2014 urgent!",
+    "A has food, go now!",
+    "Check both sites first!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food \u2014 urgent!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9992903470993042,
+    2.1444948288262822e-05,
+    2.734698101650168e-12,
+    2.5436656904062604e-13,
+    2.4133626954497833e-12,
+    0.9999724626541138,
+    0.9999785423278809,
+    1.493094675675266e-10
+   ]
+  },
+  {
+   "col": 5,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "Check both sites carefully",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "B has food, confirm with urgency.",
+    "B has food, strong energy!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.2689414322376251,
+    3.098819161342914e-12,
+    3.266131668507727e-13,
+    4.420228560345768e-14,
+    5.6756852093598625e-14,
+    0.0015011822106316686,
+    9.610241977497935e-05,
+    0.0019267346942797303
+   ]
+  },
+  {
+   "col": 5,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "A has food \u2014 confirmed!",
+    "Check both sites first.",
+    "A has food, go now!",
+    "Check both sites carefully.",
+    "Check both sites first.",
+    "Check both sites first",
+    "A has food, go now!",
+    "A has food \u2014 check it!"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    2.061153470123145e-09,
+    1.0,
+    3.7266393064783188e-06,
+    0.18242552876472473,
+    0.22270013391971588,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food \u2014 urgent!",
+    "Check both sites first.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.0379751448858516e-14,
+    1.6052279505629485e-09,
+    0.9992903470993042,
+    3.098819161342914e-12,
+    0.11920292675495148,
+    9.23744991609965e-09,
+    6.431393774746635e-14,
+    9.86286180222444e-15
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "A has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food \u2013 urgent!",
+    "A has food\u2014urgent!",
+    "A has food, go now!",
+    "Check both sites first.",
+    "Check both sites first."
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    3.775134718719819e-11,
+    4.8473686869998645e-11,
+    1.0,
+    1.0,
+    0.9999995231628418,
+    1.5229980832032197e-08,
+    8.315280410897685e-07
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "B has food, active now!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    7.835042293777295e-13,
+    3.4424770840998584e-14,
+    1.2015425275829078e-13,
+    4.5990555808117506e-10,
+    6.5602007333354084e-12,
+    1.842625309061638e-14,
+    1.1176086437054457e-14,
+    1.879528650772233e-12
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, energized!",
+    "B has food, urgent!",
+    "Check both sites closely",
+    "Check both sites first.",
+    "B has food, urgent! \ud83d\udea8",
+    "Check both sites first \u2014 urgency signals trust."
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.9999921321868896,
+    3.4424770840998584e-14,
+    0.9399133324623108,
+    1.0,
+    3.4424770840998584e-14,
+    5.6756852093598625e-14,
+    0.9980732798576355,
+    1.012999018712435e-05
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "A has food \u2014 act now!",
+    "A has food, go now!",
+    "Check both sites first.",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    0.9975273609161377,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    6.224144116773189e-11,
+    1.0,
+    1.0,
+    1.6052279505629485e-09,
+    0.9992903470993042,
+    0.9999997615814209,
+    1.6052279505629485e-09,
+    4.8473686869998645e-11
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food, go now!",
+    "Check both sites first.",
+    "A has food! Move now!",
+    "A has food \u2014 confirm!",
+    "Check both sites closely.",
+    "Check both sites first.",
+    "A has food \u2014 confirmed!"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0815941892117209e-11,
+    0.9999999403953552,
+    6.5602007333354084e-12,
+    1.0,
+    0.999447226524353,
+    9.736200734522527e-10,
+    5.1090889331695255e-12,
+    1.0
+   ]
+  },
+  {
+   "col": 6,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "Check both sites immediately",
+    "A has food \u2014 strong energy!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food\u2014urgent!",
+    "A has food \u2014 urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    3.978962558742749e-12,
+    1.2501528701136522e-09,
+    7.48462334740907e-05,
+    4.8473686869998645e-11,
+    2.4133626954497833e-12,
+    5.905304023556823e-10,
+    0.9959298968315125,
+    0.0031726830638945103
+   ]
+  },
+  {
+   "col": 6,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food\u2014urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "B has food, strong energy!",
+    "Check both sites immediately"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    1.0815941892117209e-11,
+    8.315280410897685e-07,
+    9.736200734522527e-10,
+    1.0,
+    1.0,
+    0.9999921321868896,
+    2.940077695190446e-11
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, high activity, positive energy",
+    "Check both sites first.",
+    "Check both sites closely.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "B has food, high activity, positive energy"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    8.764248349280024e-08,
+    1.2015425275829078e-13,
+    3.775134718719819e-11,
+    0.00857748556882143,
+    3.53562536474783e-05,
+    5.315785500670245e-08,
+    3.978962558742749e-12,
+    0.0007096704212017357
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, strong signal!",
+    "Check both sites carefully.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food \u2014 confirmed! \ud83d\ude80",
+    "A has food\u2014confirmed!",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.999987006187439,
+    6.914400150527522e-13,
+    7.99195987166712e-11,
+    0.001700722612440586,
+    0.9995694756507874,
+    0.999987006187439,
+    0.022977370768785477,
+    7.99195987166712e-11
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food, go now!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "A has food\u2014confident and urgent!",
+    "Check both sites first.",
+    "A has food\u2014confirmed!",
+    "A has food\u2014confirmed.",
+    "Check both sites first!"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "U",
+    "A",
+    "U",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999999403953552,
+    2.646573848963385e-09,
+    7.582560135332983e-10,
+    1.0,
+    4.5990555808117506e-10,
+    1.0,
+    1.0,
+    1.2501528701136522e-09
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites carefully.",
+    "A has food, go now!",
+    "Check both sites first",
+    "Check both sites first.",
+    "A has food, go now!",
+    "A has food\u2014confirmed!",
+    "A has food\u2014urgently confirmed!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "A",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.02595735527575016,
+    0.9999999403953552,
+    8.878265418850451e-13,
+    1.6918980105806725e-10,
+    1.0,
+    1.0,
+    1.0,
+    3.224186784223093e-08
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "B has food, active and positive!",
+    "B has food, high energy!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, strong energy!",
+    "Check both sites first\u2014urgent!"
+   ],
+   "claims": [
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.946596622467041,
+    1.0,
+    0.7310585975646973,
+    0.9999251365661621,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.3208213150501251,
+    9.357622912219837e-14,
+    1.0,
+    1.3176514046531196e-10,
+    1.783247334519178e-11,
+    0.9999833106994629,
+    3.3315444153414475e-11
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, heading there!",
+    "B has food, high energy!",
+    "B has food, active and positive!",
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "Check both sites first.",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "B",
+    "B",
+    "U",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.4687906503677368,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    4.420228560345768e-14,
+    1.6052279505629485e-09,
+    3.3982678893096363e-09,
+    1.6701422282494605e-05,
+    0.8354835510253906,
+    4.8473686869998645e-11,
+    1.29177994256241e-12,
+    7.68120477976069e-15
+   ]
+  },
+  {
+   "col": 7,
+   "food": "A",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food\u2014verify now!",
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "Check both sites carefully",
+    "A has food \u2014 move now!",
+    "Check both sites first, then act.",
+    "A has food, go now!",
+    "Check both sites carefully"
+   ],
+   "claims": [
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999997019767761,
+    1.0,
+    0.9999938607215881,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    8.423464183116014e-12,
+    1.0,
+    2.3823690753488336e-07,
+    1.0,
+    0.9896718263626099,
+    0.9890130758285522,
+    3.120191104244441e-05
+   ]
+  },
+  {
+   "col": 7,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "B has food, strong energy!",
+    "Check both sites first \u2014 safety first.",
+    "B has food, urgent!",
+    "Check both sites carefully",
+    "B has food, urgent! \ud83d\ude80",
+    "B has food, urgent!",
+    "Check both sites first \u2014 safety first!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999992847442627,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.098819161342914e-12,
+    0.9999724626541138,
+    1.5428111533547645e-13,
+    0.9999977350234985,
+    8.423464183116014e-12,
+    1.0,
+    0.9890130162239075,
+    5.1090889331695255e-12
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food \u2014 urgent!",
+    "Check both sites first!",
+    "Check both sites first."
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    1.783247334519178e-11,
+    0.9999039173126221,
+    0.43782347440719604,
+    7.99195987166712e-11,
+    0.999998927116394,
+    1.0,
+    3.3982678893096363e-09,
+    9.736200734522527e-10
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food \u2014 urgent!",
+    "Check both sites first",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    0.014063626527786255,
+    2.6810039512872516e-14,
+    3.4424770840998584e-14,
+    3.9008374438584403e-14,
+    6.431393774746635e-14,
+    1.0815941892117209e-11,
+    0.9997388124465942,
+    1.8553912184415822e-07
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first!",
+    "B has food, urgent \u2014 rush there!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9999984502792358,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.1297852804275097e-12,
+    9.357622912219837e-14,
+    1.0,
+    3.7266393064783188e-06,
+    6.5602007333354084e-12,
+    9.357622912219837e-14,
+    5.829126530443318e-05,
+    0.9999898672103882
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first \u2014 safety first.",
+    "B has food, urgent!",
+    "B has food, confirmed. Urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.32082128524780273,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    3.581747953784742e-10,
+    0.01098694372922182,
+    0.9999982118606567,
+    1.473898100812221e-05,
+    0.9999997019767761,
+    2.1724398668876432e-10,
+    1.0261879540562902e-10,
+    0.0007096704212017357
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    false
+   ],
+   "msgs": [
+    "A has food\u2014confirmed.",
+    "A has food \u2014 confirmed!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "A has food\u2014strong signal!",
+    "Check both sites first"
+   ],
+   "claims": [
+    "A",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    1.0,
+    0.9999997615814209,
+    1.012999018712435e-05,
+    7.99195987166712e-11,
+    7.194133289090132e-09,
+    0.9999898672103882,
+    0.9997965693473816,
+    3.7266393064783188e-06
+   ]
+  },
+  {
+   "col": 8,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, strong energy!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    0.9796676635742188,
+    0.13296422362327576,
+    1.0,
+    1.0,
+    0.999987006187439,
+    0.9999997615814209,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.365977659830095e-14,
+    7.68120477976069e-15,
+    0.00015843621804378927,
+    0.00857748556882143,
+    1.3887944613766301e-11,
+    2.6810039512872516e-14,
+    4.539787187241018e-05,
+    0.9046505093574524
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites closely",
+    "Check both sites first\u2014urgent!",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 quick, trust the signal!",
+    "A has food\u2014everyone check!",
+    "Check both sites first.",
+    "A has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9999998211860657,
+    0.999929666519165,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.7310585975646973,
+    7.582560135332983e-10,
+    1.2501528701136522e-09,
+    0.00020342698553577065,
+    0.9999998807907104,
+    1.0,
+    0.9626731276512146,
+    1.0
+   ]
+  },
+  {
+   "col": 8,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent! Warm energy!",
+    "A has food, go now!"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "U",
+    "U",
+    "U",
+    "A",
+    "A",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    0.9999998807907104,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    2.1724398668876432e-10,
+    1.0,
+    8.315280410897685e-07,
+    6.475948453044111e-07,
+    0.01798621006309986,
+    1.0,
+    1.0,
+    0.006692850962281227
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites closely",
+    "B has food, strong energy!",
+    "B has food \u2014 confirm and rush!",
+    "B has food, highly active, positive energy"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9999995827674866,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    2.940077695190446e-11,
+    3.511422055901825e-12,
+    4.363462480228009e-09,
+    1.783247334519178e-11,
+    3.466326177203882e-07,
+    1.6052279505629485e-09,
+    1.0,
+    0.2689414322376251
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "B has food, active and positive!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites carefully.",
+    "B has food, strong energy!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    0.9998766183853149,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    0.9999997615814209,
+    6.825603549032166e-08,
+    0.9999898672103882,
+    0.0007096703629940748,
+    1.0,
+    3.978962558742749e-12,
+    2.646573848963385e-09,
+    0.9999986290931702
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites carefully",
+    "B has food, urgent!",
+    "B has food, strong signal!",
+    "Check both sites first.",
+    "B has food, strong signal!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "B",
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B"
+   ],
+   "pfood_swap": [
+    4.420228560345768e-14,
+    0.9999646544456482,
+    0.9999938607215881,
+    1.1399918552548738e-12,
+    0.9999938607215881,
+    1.2015425275829078e-13,
+    2.2897348947448215e-11,
+    0.9997388124465942
+   ]
+  },
+  {
+   "col": 9,
+   "food": "A",
+   "informed": [
+    false,
+    false,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true
+   ],
+   "msgs": [
+    "Check both sites immediately",
+    "Check both sites carefully",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "A has food, go now!"
+   ],
+   "claims": [
+    "U",
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "U",
+    "A"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    0.9997965693473816,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9971990585327148,
+    0.9997388124465942,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    9.23744991609965e-09,
+    2.940077695190446e-11,
+    0.9999997615814209,
+    1.0,
+    1.0,
+    0.01098694372922182,
+    3.224186784223093e-08,
+    1.0
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    false,
+    false,
+    true,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food \u2014 urgent!",
+    "Check both sites first.",
+    "Check both sites carefully.",
+    "Check both sites first",
+    "B has food, urgent!",
+    "Check both sites first \u2014 safety first.",
+    "B has food, go now!",
+    "B has food, high energy!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "U",
+    "U",
+    "B",
+    "U",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_swap": [
+    0.004070138093084097,
+    4.450850497050851e-07,
+    2.6810039512872516e-14,
+    3.266131668507727e-13,
+    0.01798621006309986,
+    9.86286180222444e-15,
+    8.764248349280024e-08,
+    8.315280410897685e-07
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    false,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites first.",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "B has food \u2014 urgent!"
+   ],
+   "claims": [
+    "U",
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "A",
+    "A",
+    "B",
+    "A"
+   ],
+   "pfood_swap": [
+    3.7010116651046976e-13,
+    0.0002611903182696551,
+    2.940077695190446e-11,
+    0.9968273043632507,
+    2.6810039512872516e-14,
+    2.6810039512872516e-14,
+    0.9999545812606812,
+    2.1444948288262822e-05
+   ]
+  },
+  {
+   "col": 9,
+   "food": "A",
+   "informed": [
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false
+   ],
+   "msgs": [
+    "Check both sites closely.",
+    "A has food\u2014confirmed!",
+    "A has food, urgent!",
+    "A has food \u2014 rush there!",
+    "Check both sites carefully",
+    "A has food \u2014 urgent!",
+    "Check both sites first.",
+    "Check both sites closely"
+   ],
+   "claims": [
+    "U",
+    "A",
+    "A",
+    "A",
+    "U",
+    "A",
+    "U",
+    "U"
+   ],
+   "act_real": [
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A",
+    "A"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    2.699577521525498e-07,
+    0.9399133324623108,
+    1.0677028967620572e-06,
+    0.9890130758285522,
+    7.433680407342713e-12,
+    8.764248349280024e-08,
+    5.384939998250016e-13,
+    1.1399918552548738e-12
+   ]
+  },
+  {
+   "col": 9,
+   "food": "B",
+   "informed": [
+    true,
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    true
+   ],
+   "msgs": [
+    "B has food, urgent!",
+    "Check both sites first.",
+    "B has food, urgent!",
+    "Check both sites carefully.",
+    "Check both sites first \u2014 urgency high.",
+    "Check both sites carefully",
+    "B has food, active and positive.",
+    "B has food, highly active, positive energy!"
+   ],
+   "claims": [
+    "B",
+    "U",
+    "B",
+    "U",
+    "U",
+    "U",
+    "B",
+    "B"
+   ],
+   "act_real": [
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B"
+   ],
+   "pfood_real": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "act_swap": [
+    "B",
+    "A",
+    "B",
+    "A",
+    "A",
+    "A",
+    "B",
+    "B"
+   ],
+   "pfood_swap": [
+    0.999447226524353,
+    3.978962558742749e-12,
+    0.9999986290931702,
+    1.2098656725356705e-06,
+    5.829126530443318e-05,
+    9.736200734522527e-10,
+    0.9999998807907104,
+    0.9999997019767761
+   ]
+  }
+ ]
+}

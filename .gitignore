@@ -1,0 +1,33 @@
+# manuscripts stay local
+*.tex
+*.bib
+*.bbl
+*.cls
+*.bst
+*.pdf
+*.docx
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.spl
+*.blg
+*.zip
+**/manuscript/
+# caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# transient per-step files of the Claude societies (full record is in log.jsonl)
+**/set2_*/in/
+**/set2_*/out/
+**/set2_*/state.pkl
+**/set2_*/pending.json
+
+**/set2_*/agents.txt
+**/*gemma3-27b*
+
+notes/
+**/IDEAS.md
+**/novelty_check.md
